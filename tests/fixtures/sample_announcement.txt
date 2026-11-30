@@ -1,0 +1,6 @@
+SAMPLE FIXTURE (synthetic text for tests, not a real filing)
+To, BSE Limited
+Sub: Outcome of Board Meeting
+The Board of Directors of Example Industries Limited at its meeting held today has declared
+an interim dividend of Rs. 5.50 per equity share of face value Rs. 2 each for the financial year 2026-27.
+The record date for the purpose of the interim dividend is 4 December 2026.
